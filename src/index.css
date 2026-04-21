@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2368e9;
+  --color-primary-dark: #1a4eb0;
+  --color-primary-light: #f0f7ff;
+  --color-accent: #07b4d4;
+  --color-accent-dark: #058ba4;
+  --color-accent-light: #ecfdff;
+  --color-slate-950: #020617;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-slate-800 bg-white antialiased selection:bg-primary/20 selection:text-primary;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight font-black;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply bg-slate-950/40 backdrop-blur-xl border border-white/10;
+  }
+  
+  .agency-gradient {
+    background: linear-gradient(135deg, #2368e9 0%, #158ddf 50%, #07b4d4 100%);
+  }
+
+  .agency-gradient-text {
+    @apply text-transparent bg-clip-text;
+    background-image: linear-gradient(135deg, #2368e9 0%, #158ddf 50%, #07b4d4 100%);
+  }
+  
+  .blue-gradient {
+    background: linear-gradient(135deg, #2368e9 0%, #158ddf 100%);
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .bg-dot-pattern {
+    background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .mask-fade-out {
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  }
+}
