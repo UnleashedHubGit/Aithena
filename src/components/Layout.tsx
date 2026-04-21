@@ -64,7 +64,6 @@ export const Navbar = () => {
       ]
     },
     { name: 'REFERENCE', href: '/reference' },
-    { name: 'SEO MONITOR', href: '/seo-monitor' },
     { 
       name: 'BLOG', 
       href: '/blog', 

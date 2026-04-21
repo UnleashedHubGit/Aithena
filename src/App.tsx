@@ -19,7 +19,6 @@ import { Piskotki } from './pages/Piskotki';
 import { Akademija } from './pages/Akademija';
 import { Pomoc } from './pages/Pomoc';
 import { Vizitka } from './pages/Vizitka';
-import { SEOMonitor } from './pages/SEOMonitor';
 import { Logotipi } from './pages/Logotipi';
 import { Fotografiranje } from './pages/Fotografiranje';
 import { Tekstopisje } from './pages/Tekstopisje';
@@ -50,7 +49,6 @@ export default function App() {
           <Route path="akademija" element={<Akademija />} />
           <Route path="pomoc" element={<Pomoc />} />
           <Route path="vizitka" element={<Vizitka />} />
-          <Route path="seo-monitor" element={<SEOMonitor />} />
         </Route>
       </Routes>
     </BrowserRouter>
