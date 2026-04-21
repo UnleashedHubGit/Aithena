@@ -27,25 +27,25 @@ export const Services = () => {
       icon: Globe,
       title: "Spletne storitve",
       description: "Celovite rešitve za vašo spletno prisotnost, od preprostih strani do kompleksnih sistemov.",
-      items: ["Izdelava spletnih strani", "Izdelava spletnih trgovin", "Vzdrževanje spletnih strani", "Spletno gostovanje"]
+      items: ["Izdelava spletnih strani", "Izdelava spletnih trgovin", "Vzdrževanje spletnih strani", "Spletno gostovanje", "Tehnična podpora"]
     },
     {
       icon: Search,
       title: "Spletni marketing",
       description: "Povečajte svojo vidnost in prodajo na spletu s strateško načrtovanimi kampanjami.",
-      items: ["Optimizacija spletnih strani (SEO)", "Google Ads oglaševanje", "Facebook oglaševanje", "Email marketing"]
+      items: ["Optimizacija spletnih strani (SEO)", "Google Ads oglaševanje", "Facebook oglaševanje", "Socialna omrežja", "Google Analitika"]
     },
     {
       icon: Palette,
       title: "Dizajn & Vsebina",
       description: "Kreativne rešitve, ki pritegnejo pozornost in gradijo zaupanje v vašo blagovno znamko.",
-      items: ["Oblikovanje logotipov in CGP", "Fotografiranje in video produkcija", "Prevajanje in pisanje vsebin", "Grafično oblikovanje"]
+      items: ["Oblikovanje logotipov in CGP", "Slikovna & video vsebina", "Pisanje vsebin (Tekstopisje)", "Grafično oblikovanje"]
     },
     {
       icon: Bot,
       title: "AI & Avtomatizacija",
       description: "Uporabite moč umetne inteligence za optimizacijo vaših poslovnih procesov.",
-      items: ["AI Chatboti", "Avtomatizacija procesov", "AI Agenti", "Integracija AI orodij"]
+      items: ["AI Chatboti", "Avtomatizacija procesov", "AI Agenti", "AI Integracije po meri"]
     }
   ];
 
