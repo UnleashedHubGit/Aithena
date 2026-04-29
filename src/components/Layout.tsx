@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, Outlet } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
+import { ScrollTop } from './ScrollTop';
 import { 
   Cpu, 
   ChevronDown, 
@@ -360,6 +361,7 @@ export const Footer = () => (
 export const Layout = () => {
   return (
     <div className="min-h-screen flex flex-col">
+      <ScrollTop />
       <Navbar />
       <main className="flex-grow">
         <Outlet />
