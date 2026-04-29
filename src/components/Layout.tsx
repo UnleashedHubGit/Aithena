@@ -348,7 +348,7 @@ export const Footer = () => (
         </ul>
       </div>
     </div>
-    <div className="max-w-7xl mx-auto px-6 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-black uppercase tracking-widest text-white/40">
+    <div className="max-w-7xl mx-auto px-6 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-black uppercase tracking-widest text-white">
       <p>Copyright © 2026 Aithena. Vse pravice pridržane.</p>
       <div className="flex gap-8">
         <a href="#" className="hover:agency-gradient-text transition-all">Zemljevid strani</a>
