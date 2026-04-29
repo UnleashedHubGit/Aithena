@@ -101,7 +101,7 @@ export const GoogleAds = () => {
           <div className="relative z-10">
             <h2 className="text-4xl lg:text-6xl font-black uppercase tracking-tighter mb-8 leading-tight">
               POTREBUJETE <br />
-              <span className="text-white/60">VEČ STRANK?</span>
+              <span className="text-white/60 pr-4">VEČ STRANK?</span>
             </h2>
             <p className="text-xl text-white/70 mb-12 max-w-2xl mx-auto font-medium leading-relaxed">
               Izkoristite moč Googla in naj vaše podjetje zasije tam, kjer vas stranke najbolj potrebujejo.

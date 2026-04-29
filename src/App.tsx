@@ -3,8 +3,9 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { Services } from './pages/Services';
-import { Pricing } from './pages/Pricing';
 import { References } from './pages/References';
+import { SuccessStories } from './pages/SuccessStories';
+import { WhyUs } from './pages/WhyUs';
 import { Blog } from './pages/Blog';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
@@ -39,8 +40,9 @@ export default function App() {
           <Route path="storitve/logotipi" element={<Logotipi />} />
           <Route path="storitve/fotografiranje" element={<Fotografiranje />} />
           <Route path="storitve/tekstopisje" element={<Tekstopisje />} />
-          <Route path="ceniki" element={<Pricing />} />
           <Route path="reference" element={<References />} />
+          <Route path="nase-zmage" element={<SuccessStories />} />
+          <Route path="zakaj-mi" element={<WhyUs />} />
           <Route path="blog" element={<Blog />} />
           <Route path="o-nas" element={<About />} />
           <Route path="kontakt" element={<Contact />} />

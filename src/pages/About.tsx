@@ -5,7 +5,7 @@ import { Users, Target, Rocket, Lightbulb, ShieldCheck, Heart, ArrowRight } from
 export const About = () => {
   return (
     <div className="pb-24">
-      <section className="agency-gradient py-16 lg:py-24 text-center text-white relative overflow-hidden">
+      <section className="agency-gradient py-20 lg:py-32 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <motion.div
@@ -13,56 +13,97 @@ export const About = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-white/60 font-black text-xs uppercase tracking-[0.4em] mb-6">SPOZNAJTE NAS / KDO SMO</p>
-            <h1 className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-8 leading-tight">
-              EKIPA <br />
-              <span className="text-white/60">AITHENA</span>
+            <p className="text-white/60 font-black text-xs uppercase tracking-[0.4em] mb-6">SPOZNAJTE NAŠO POT / KDO SMO</p>
+            <h1 className="text-5xl lg:text-8xl font-black uppercase tracking-tighter mb-8 leading-none">
+              NAŠA <br />
+              <span className="text-white/60">ZGODBA</span>
             </h1>
-            <p className="text-xl text-white/80 max-w-2xl mx-auto leading-relaxed font-medium">
-              Smo več kot digitalna agencija. Smo vaš strateški partner, ki združuje kreativni kaos z inženirsko natančnostjo.
+            <p className="text-xl lg:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed font-medium">
+              Vsak uspeh se začne z vizijo. In z vprašanjem: kako lahko digitalni svet spremenimo v vašo največjo prednost?
             </p>
           </motion.div>
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-6 -mt-2 relative z-20">
-        <div className="bg-white rounded-[3rem] shadow-2xl p-12 lg:p-20 grid lg:grid-cols-2 gap-20 items-center mb-32 border border-slate-100">
+      <div className="max-w-7xl mx-auto px-6 -mt-10 relative z-20">
+        <div className="bg-white rounded-[3.5rem] shadow-2xl p-12 lg:p-24 grid lg:grid-cols-2 gap-20 items-center mb-32 border border-slate-100">
           <div>
-            <p className="text-primary font-black text-xs uppercase tracking-[0.3em] mb-4">NAŠA FILOZOFIJA</p>
-            <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-tight">
+            <p className="text-primary font-black text-xs uppercase tracking-[0.3em] mb-4">ZAČETEK IN VIZIJA</p>
+            <h2 className="text-4xl lg:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-tight">
               KREIRAMO <br />
-              <span className="agency-gradient-text">PRIHODNOST</span>
+              <span className="agency-gradient-text">Z NAVDIHOM</span>
             </h2>
-            <p className="text-slate-500 mb-6 leading-relaxed text-lg italic">
-              "Verjamemo, da digitalni svet ne sme biti le vizualno privlačen, temveč mora biti predvsem uporaben in učinkovit."
+            <p className="text-slate-500 mb-8 leading-relaxed text-xl italic font-medium">
+              "Digitalni svet niso le kode in slikovne točke, ampak prostor, kjer se uresničujejo poslovne sanje."
             </p>
-            <p className="text-slate-500 mb-6 leading-relaxed">
-              Agencija Aithena je bila zasnovana z enim samim ciljem: premakniti meje digitalnega marketinga v regiji. Od skromnih začetkov do ekipe, ki danes upravlja milijonske proračune za oglaševanje, smo ostali zvesti svoji radovednosti.
-            </p>
-            <p className="text-slate-500 mb-10 leading-relaxed">
-              Združujemo podatkovno analitiko, psihologijo potrošnika in napredne AI tehnologije, da vašemu podjetju zagotovimo prednost, ki je konkurenti ne morejo enostavno kopirati.
-            </p>
-            <div className="grid grid-cols-2 gap-8 py-8 border-y border-slate-100 mb-10">
+            <div className="space-y-6 text-slate-500 text-lg leading-relaxed">
+              <p>
+                Agencija Aithena se je rodila iz preproste ideje: ponuditi trgu nekaj več kot le 'standardne' digitalne storitve. Želeli smo ustvariti prostor, kjer se tehnološka dovršenost sreča s strateško prodornostjo.
+              </p>
+              <p>
+                Danes nismo več le ekipa strokovnjakov; smo strateški partnerji, ki dihajo z vašim podjetjem. Naša pot od prve vrstice kode do upravljanja kompleksnih digitalnih ekosistemov je bila tlakovana z nenehnim učenjem in željo po premikanju meja.
+              </p>
+              <p>
+                Združujemo napredno podatkovno analitiko, psihologijo potrošnika in umetno inteligenco, da ustvarimo digitalne izkušnje, ki ne le delujejo, ampak navdušujejo.
+              </p>
+            </div>
+            <div className="grid grid-cols-2 gap-10 py-10 border-y border-slate-100 my-10">
               <div>
-                <div className="text-3xl font-black text-slate-900 mb-1">16+</div>
-                <div className="text-xs font-black uppercase tracking-widest text-slate-400">LET IZKUŠENJ</div>
+                <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="text-4xl font-black text-slate-900 mb-2">16+</motion.div>
+                <div className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">LET REVOLUCIJE</div>
               </div>
               <div>
-                <div className="text-3xl font-black text-slate-900 mb-1">500+</div>
-                <div className="text-xs font-black uppercase tracking-widest text-slate-400">PROJEKTOV</div>
+                <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="text-4xl font-black text-slate-900 mb-2">500+</motion.div>
+                <div className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">USPEŠNIH ZGODB</div>
               </div>
             </div>
-            <button className="bg-slate-900 text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary transition-all flex items-center gap-3 group shadow-xl">
-              DELAJTE Z NAMI <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-2" />
+            <button className="bg-slate-900 text-white px-12 py-6 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary transition-all flex items-center gap-4 group shadow-xl hover:shadow-primary/20">
+              POSTANITE DEL ZGODBE <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-2" />
             </button>
           </div>
           <div className="relative">
-            <div className="rounded-[3rem] overflow-hidden shadow-2xl relative z-10 aspect-[4/5]">
-              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200" alt="Aithena Agency Life" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+            <div className="rounded-[4rem] overflow-hidden shadow-2xl relative z-10 aspect-[4/5] border-8 border-white">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1200" alt="Aithena Strategic Meeting" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
             </div>
-            <div className="absolute -top-10 -left-10 w-48 h-48 agency-gradient rounded-full opacity-10 blur-3xl"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] agency-gradient rounded-full opacity-5 blur-[120px]"></div>
           </div>
         </div>
+
+        <div className="grid md:grid-cols-2 gap-12 mb-32">
+          <div className="bg-slate-900 rounded-[3.5rem] p-12 lg:p-20 text-white relative overflow-hidden group">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl -mr-32 -mt-32 transition-transform duration-700 group-hover:scale-125"></div>
+            <h3 className="text-3xl font-black uppercase tracking-tighter mb-8 relative z-10 pr-4">KAJ POČNEMO?</h3>
+            <div className="space-y-6 relative z-10 text-white/70 text-lg leading-relaxed">
+              <p>
+                Ne izdelujemo le spletnih strani. Gradimo digitalne prodajne sisteme. Naš pristop temelji na treh stebrih:
+              </p>
+              <ul className="space-y-4 font-bold text-white uppercase text-sm tracking-widest">
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-primary rounded-full"></span>
+                  STRATEŠKO NAČRTOVANJE
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-primary rounded-full"></span>
+                  VRHUNSKA IZVEDBA
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-primary rounded-full"></span>
+                  OPTIMIZACIJA NA PODLAGI PODATKOV
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="bg-slate-50 rounded-[3.5rem] p-12 lg:p-20 border border-slate-100 flex flex-col justify-center">
+            <h3 className="text-3xl font-black text-slate-900 uppercase tracking-tighter mb-8 pr-4">ZAKAJ AITHENA?</h3>
+            <p className="text-slate-500 text-lg leading-relaxed mb-8">
+              Ime <strong>Aithena</strong> združuje moč umetne inteligence (AI) in modrosti boginje Atene. Verjamemo, da je prihodnost v sinergiji med tehnologijo in človeško intuicijo.
+            </p>
+            <p className="text-slate-500 text-lg leading-relaxed">
+              V svetu, kjer so vsi procesi avtomatizirani, mi ohranjamo osebni pristop in kreativno iskro. To je tisto, kar naše stranke loči od njihove konkurence.
+            </p>
+          </div>
+        </div>
+
 
         <div className="bg-slate-50 rounded-[4rem] p-12 lg:p-24 mb-32 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -mr-48 -mt-48 blur-3xl"></div>
@@ -89,40 +130,6 @@ export const About = () => {
           </div>
         </div>
 
-        <div>
-          <div className="text-center mb-20">
-            <p className="text-primary font-black text-xs uppercase tracking-[0.3em] mb-4">STROKOVNA JEDRA</p>
-            <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter font-black">VODSTVO AGENCIJE</h2>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
-            {[
-              { name: "Marko Novak", role: "CEO & STRATEGY", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" },
-              { name: "Ana Koren", role: "CREATIVE DIRECTOR", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400" },
-              { name: "Luka Zupan", role: "TECHNICAL LEAD", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" },
-              { name: "Maja Hribar", role: "HEAD OF UX", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=400" }
-            ].map((m, i) => (
-              <motion.div 
-                key={i} 
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="group"
-              >
-                <div className="relative mb-6 rounded-[2.5rem] overflow-hidden aspect-square shadow-xl">
-                  <img src={m.img} alt={m.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" referrerPolicy="no-referrer" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-                    <div className="bg-white/10 backdrop-blur-md border border-white/20 w-full p-4 rounded-xl text-center">
-                      <span className="text-white text-xs font-black uppercase tracking-widest">POGLEJ BIO</span>
-                    </div>
-                  </div>
-                </div>
-                <h4 className="text-lg font-black text-slate-900 mb-1 uppercase tracking-tighter">{m.name}</h4>
-                <p className="text-[10px] font-black text-primary uppercase tracking-[0.3em]">{m.role}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
       </div>
     </div>
   );

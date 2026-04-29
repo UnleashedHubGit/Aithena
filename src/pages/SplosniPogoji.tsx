@@ -73,7 +73,7 @@ export const SplosniPogoji = () => {
                     <Lock className="w-8 h-8" />
                 </div>
                 <div>
-                    <h4 className="font-black text-slate-900 uppercase tracking-tighter mb-2">POTREBUJETE DODATNA POJASNILA?</h4>
+                    <h4 className="font-black text-slate-900 uppercase tracking-tighter mb-2 pr-4">POTREBUJETE DODATNA POJASNILA?</h4>
                     <p className="text-slate-400 text-sm font-medium">Za vsa vprašanja glede pogojev nas lahko kontaktirate na <span className="text-primary font-bold">info@aithena.co</span>.</p>
                 </div>
             </div>

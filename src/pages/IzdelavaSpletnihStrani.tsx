@@ -31,7 +31,7 @@ export const IzdelavaSpletnihStrani = () => {
             <p className="text-primary font-black text-xs uppercase tracking-[0.3em] mb-4">VAŠ DIGITALNI PRODAJALEC</p>
             <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-tight">
               ZAKAJ POTREBUJETE <br />
-              <span className="agency-gradient-text">VRHUNSKO STRAN?</span>
+              <span className="agency-gradient-text pr-4">VRHUNSKO STRAN?</span>
             </h2>
             <p className="text-slate-500 mb-10 leading-relaxed text-lg">
               Vaša spletna stran je prvi stik stranke z vašim podjetjem. V agenciji Aithena vsak projekt načrtujemo s poudarkom na uporabniški izkušnji (UX), hitrosti in konverzijah.
@@ -102,7 +102,7 @@ export const IzdelavaSpletnihStrani = () => {
           <div className="relative z-10">
             <h2 className="text-4xl lg:text-6xl font-black uppercase tracking-tighter mb-8 leading-tight">
               STE PRIPRAVLJENI NA <br />
-              <span className="text-white/60">NOVO SPLETNO STRAN?</span>
+              <span className="text-white/60 pr-4">NOVO SPLETNO STRAN?</span>
             </h2>
             <p className="text-xl text-white/70 mb-12 max-w-2xl mx-auto font-medium leading-relaxed">
               Kontaktirajte nas za brezplačen posvet in ponudbo, prilagojeno vašim specifičnim potrebam in ciljem.

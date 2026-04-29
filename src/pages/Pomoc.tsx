@@ -109,7 +109,7 @@ export const Pomoc = () => {
                 <div className="w-16 h-16 bg-white/5 backdrop-blur-md rounded-2xl flex items-center justify-center border border-white/10 mb-8 mx-auto lg:mx-0">
                   <LifeBuoy className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-3xl lg:text-4xl font-black uppercase tracking-tighter mb-6 leading-tight">ŠE VEDNO NISTE <br />NAŠLI ODGOVORA?</h3>
+                <h3 className="text-3xl lg:text-4xl font-black uppercase tracking-tighter mb-6 leading-tight">ŠE VEDNO NISTE <br /><span className="pr-4">NAŠLI ODGOVORA?</span></h3>
                 <p className="text-white/60 font-medium text-lg leading-relaxed">
                    Naša ekipa za podporo je na voljo, da podrobno pregleda vaš specifičen primer in ponudi operativne rešitve.
                 </p>

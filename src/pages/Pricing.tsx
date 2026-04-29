@@ -104,7 +104,7 @@ export const Pricing = () => {
           <div className="grid lg:grid-cols-2 gap-16 items-center relative z-10">
             <div>
               <p className="text-primary font-black text-xs uppercase tracking-[0.3em] mb-4">CUSTOM SOLUTION</p>
-              <h2 className="text-4xl lg:text-5xl font-black uppercase tracking-tighter mb-8 leading-tight">POTREBUJETE <br />REŠITEV PO MERI?</h2>
+              <h2 className="text-4xl lg:text-5xl font-black uppercase tracking-tighter mb-8 leading-tight">POTREBUJETE <br /><span className="pr-4">REŠITEV PO MERI?</span></h2>
               <p className="text-white/60 text-lg mb-10 leading-relaxed font-medium">
                 Vaše ambicije presegajo standardne pakete? Za kompleksne korporativne sisteme in unikatne digitalne produkte pripravimo individualno strategijo in ponudbo.
               </p>
@@ -119,7 +119,7 @@ export const Pricing = () => {
                   <p className="text-[10px] font-black uppercase tracking-widest text-white/40">ODZIVNI ČAS</p>
                </div>
                <div className="bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10 text-center mt-10">
-                  <target className="w-10 h-10 text-primary mx-auto mb-4" />
+                <Target className="w-10 h-10 text-primary mx-auto mb-4" />
                   <h4 className="text-2xl font-black mb-1 tracking-tight">1:1</h4>
                   <p className="text-[10px] font-black uppercase tracking-widest text-white/40">PODPORA</p>
                </div>
