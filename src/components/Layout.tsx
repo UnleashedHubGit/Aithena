@@ -93,17 +93,19 @@ export const Navbar = () => {
           <div className="flex items-center gap-10">
             <div className="flex items-center gap-2.5 group">
               <Mail className="w-3.5 h-3.5 text-primary" />
-              <div className="flex flex-col">
+              <div className="flex items-center">
                 <span className="font-black lowercase text-slate-900 leading-tight">info@aithena.co</span>
-                <span className="text-[8px] font-bold text-slate-400 normal-case tracking-normal leading-tight opacity-70">24/7 odziv</span>
               </div>
             </div>
             <div className="flex items-center gap-2.5 group">
               <Phone className="w-3.5 h-3.5 text-primary" />
-              <div className="flex flex-col">
+              <div className="flex items-center">
                 <span className="font-black text-slate-900 leading-tight">070 743 718</span>
-                <span className="text-[8px] font-bold text-slate-400 normal-case tracking-normal leading-tight opacity-70">Vsak dan 9:00 - 21:00</span>
               </div>
+            </div>
+            <div className="flex items-center gap-2.5 ml-4 pl-4 border-l border-slate-100">
+              <Clock className="w-3.5 h-3.5 text-primary/50" />
+              <span className="font-bold text-slate-400 normal-case">Dosegljivi vsak dan 9:00 - 21:00</span>
             </div>
           </div>
           <div className="flex items-center gap-8">
