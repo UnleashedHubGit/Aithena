@@ -80,7 +80,7 @@ export const Navbar = () => {
       ]
     },
     { name: 'REFERENCE', href: '/reference' },
-    { name: 'ZMAGE', href: '/nase-zmage' },
+    { name: 'NAŠE ZMAGE', href: '/nase-zmage' },
     { name: 'ZAKAJ IZBRATI NAS', href: '/zakaj-mi' },
     { name: 'BLOG', href: '/blog' },
     { name: 'O NAS', href: '/o-nas' },

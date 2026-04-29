@@ -164,7 +164,7 @@ export const SuccessStories = () => {
           >
             <p className="agency-gradient-text font-black text-xs uppercase tracking-[0.4em] mb-8">CASE STUDIES / REZULTATI</p>
             <h1 className="text-5xl lg:text-8xl font-black text-white uppercase tracking-tighter mb-10 leading-[0.85]">
-              NAŠE <span className="agency-gradient-text italic">ZMAGA</span> <br />
+              NAŠE <span className="agency-gradient-text italic">ZMAGE</span> <br />
               SO VAŠ <span className="text-white/20">USPEH</span>
             </h1>
             <p className="text-lg lg:text-xl text-white/50 max-w-2xl mx-auto leading-relaxed font-medium">
